@@ -1,11 +1,12 @@
 <p align="center">
-  <a href="https://mochiui.com">
-    <img src="https://github.com/consolelabs/mochi-ui/assets/12707960/94788d57-5c95-428e-a374-8ec1a460851b" alt="Mochi logo" width="100" />
-  </a>
+  <img src="https://github.com/consolelabs/mochi-ui/assets/12707960/94788d57-5c95-428e-a374-8ec1a460851b" alt="Mochi logo" width="100" />
 </p>
 
 <h1 align="center">MochiUI</h1>
 <br />
+
+> **Status:** frozen. This is the source of the former MochiUI documentation
+> site. The site is gone.
 
 > **Please note**: MochiUI is still an active work in progress, do not expect it
 > to be complete.
